@@ -44,6 +44,6 @@ in `docs/specs/2026-08-28-code-driven-audio.md` and `play198x/decisions/`.
 - **Thin consumer of Emu198x's cores** — Play198x reuses Emu198x's chip/CPU
   emulation (SID/AY/Paula/VIC, 6502/Z80) for formats that need a player, and
   decodes pure-data formats (IFF/SCR images) directly. It **never** reimplements
-  chip emulation — the same thin-consumer rule Forge198x lives under.
+  chip emulation — the same thin-consumer rule Studio198x lives under.
 - **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
-  Play198x-only decisions live in `play198x/decisions/` once it starts.
+  Play198x-only decisions live in [`play198x/decisions/`](play198x/decisions/).
