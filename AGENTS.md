@@ -6,8 +6,8 @@ This folder is the org container for the **`play198x` GitHub organisation**. It 
 
 Play198x is the 198x family's **retro media player/viewer** — it plays and
 previews vintage media (audio, images, animation) without booting a whole
-machine. See the umbrella's project context (private; not part of this repository) and the
-binding decision, the umbrella's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private; not part of this repository).
+machine. See the 198x family's shared project context (private; not part of this repository) and the
+binding decision, the 198x family's decision *Play198x is a sibling — the retro media player/viewer (audio, image, animation)* (private; not part of this repository).
 
 **Status: building.** The data-driven core (images + tracker music) is designed
 in `docs/specs/`, planned in `docs/plans/`, and implemented in `play198x/` — it
@@ -45,5 +45,5 @@ in `docs/specs/2026-08-28-code-driven-audio.md` and `play198x/decisions/`.
   emulation (SID/AY/Paula/VIC, 6502/Z80) for formats that need a player, and
   decodes pure-data formats (IFF/SCR images) directly. It **never** reimplements
   chip emulation — the same thin-consumer rule Studio198x lives under.
-- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
+- **Cross-project decisions** live in the 198x family's decisions (private; not part of this repository);
   Play198x-only decisions live in [`play198x/decisions/`](play198x/decisions/).
